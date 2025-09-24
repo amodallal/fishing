@@ -115,12 +115,12 @@ function AnonymousBookingPage() {
       <div className="min-h-screen bg-gray-900 bg-opacity-70">
         <header className="bg-gray-800 bg-opacity-80 shadow-md sticky top-0 z-10">
           <nav className="container mx-auto px-6 py-4 flex justify-between items-center">
-            <h1 className="text-xl font-bold text-blue-400">Fishing Lebanon</h1>
+            <h1 className="text-xl font-bold text-cyan-400">Marzouqa cruises</h1>
           </nav>
         </header>
 
         <main className="container mx-auto px-6 py-8">
-          <h2 className="text-4xl font-extrabold text-center mb-12 text-blue-300 drop-shadow-lg">
+          <h2 className="text-4xl font-extrabold text-center mb-12 text-cyan-300 drop-shadow-lg">
             Book Your Fishing Adventure
           </h2>
 
@@ -142,7 +142,7 @@ function AnonymousBookingPage() {
                           <img src={locationImages[location]} alt={location} className="w-full h-40 object-cover" />
                         )}
                         <div className="p-4 text-center">
-                          <h3 className="text-xl font-semibold text-blue-400 mb-2">{location}</h3>
+                          <h3 className="text-xl font-semibold text-cyan-400 mb-2">{location}</h3>
                           <p className="text-gray-400 text-sm">View Trips</p>
                         </div>
                       </div>
@@ -200,7 +200,7 @@ function AnonymousBookingPage() {
                   )}
 
                   <div>
-                    <h3 className="text-xl font-semibold text-blue-400 mb-2">{trip.location}</h3>
+                    <h3 className="text-xl font-semibold text-cyan-400 mb-2">{trip.location}</h3>
                     <p className="text-gray-400 mb-1">
                       <span className="font-medium text-gray-300">Boat:</span> {trip.boat?.name || "N/A"}
                     </p>
@@ -223,7 +223,7 @@ function AnonymousBookingPage() {
 
                   <button
                     onClick={() => handleOpenBookingModal(trip)}
-                    className="w-full mt-4 px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-md font-semibold transition duration-300 disabled:bg-gray-500"
+                    className="w-full mt-4 px-4 py-2 bg-cyan-600 hover:bg-blue-700 rounded-md font-semibold transition duration-300 disabled:bg-gray-500"
                     disabled={trip.capacity === 0}
                   >
                     {trip.capacity > 0 ? "Book Now" : "Fully Booked"}

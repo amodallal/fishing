@@ -100,10 +100,10 @@ function CaptainDashboard({ user, onLogout }) {
         <div className="min-h-screen bg-gray-900 text-white font-sans">
             <header className="bg-gray-800 shadow-md sticky top-0 z-10">
                 <nav className="container mx-auto px-6 py-4 flex justify-between items-center">
-                    <h1 className="text-xl font-bold text-blue-400">Captain's Dashboard</h1>
+                    <h1 className="text-xl font-bold text-cyan-400">Captain's Dashboard</h1>
                     <div className="flex items-center space-x-4">
                         <span className="hidden sm:block">Welcome, {user.FullName}!</span>
-                        <button onClick={handleLogout} className="px-4 py-2 bg-red-600 hover:bg-red-700 rounded-md text-sm font-medium transition duration-300">
+                        <button onClick={handleLogout} className="px-4 py-2 bg-cyan-600 hover:bg-red-700 rounded-md text-sm font-medium transition duration-300">
                             Logout
                         </button>
                     </div>
@@ -132,7 +132,7 @@ function CaptainDashboard({ user, onLogout }) {
     return (
       <div key={boat.id} className="bg-gray-800 rounded-lg shadow-lg p-6">
         <img src={boatImage} alt={`Image of the boat ${boat.name}`} />
-        <h3 className="text-xl font-semibold text-green-400">{boat.name}</h3>
+        <h3 className="text-xl font-semibold text-cyan-400">{boat.name}</h3>
         <p className="text-gray-400">Capacity: {boat.capacity} people</p>
       </div>
     );
@@ -144,7 +144,7 @@ function CaptainDashboard({ user, onLogout }) {
                 <section>
                     <div className="flex justify-between items-center mb-6">
                         <h2 className="text-3xl font-bold">My Trips</h2>
-                        <button onClick={() => setIsTripModalOpen(true)} className="px-5 py-2 bg-blue-600 hover:bg-blue-700 rounded-md font-semibold transition duration-300">
+                        <button onClick={() => setIsTripModalOpen(true)} className="px-5 py-2 bg-cyan-600 hover:bg-blue-700 rounded-md font-semibold transition duration-300">
                             + Add Trip
                         </button>
                     </div>
@@ -153,7 +153,7 @@ function CaptainDashboard({ user, onLogout }) {
                             <div key={trip.id} className="bg-gray-800 rounded-lg shadow-lg p-6">
                                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                                     <div>
-                                        <h3 className="text-xl font-semibold text-blue-400">{trip.location}</h3>
+                                        <h3 className="text-xl font-semibold text-cyan-400">{trip.location}</h3>
                                         <p className="text-gray-400">{new Date(trip.date).toLocaleDateString()}</p>
                                         <p className={`font-bold ${trip.status === 'Active' ? 'text-green-500' : 'text-red-500'}`}>{trip.status}</p>
                                     </div>
@@ -194,7 +194,7 @@ function CaptainDashboard({ user, onLogout }) {
                                                     }
                                                     }
                                                 }}
-                                                className="ml-2 px-1 py-0.5 text-xs bg-red-600 hover:bg-red-700 rounded-md"
+                                                className="ml-2 px-1 py-0.5 text-xs bg-cyan-600 hover:bg-red-700 rounded-md"
                                                 >
                                                 Cancel Reservation
                                                 </button>
@@ -228,7 +228,7 @@ function CaptainDashboard({ user, onLogout }) {
         alert(err.message);
       }
     }}
-    className="px-3 py-1 bg-red-600 hover:bg-red-700 rounded-md font-semibold text-white text-sm transition duration-300"
+    className="px-3 py-1 bg-cyan-600 hover:bg-red-700 rounded-md font-semibold text-white text-sm transition duration-300"
     disabled={trip.status === "Cancelled"}
   >
     {trip.status === "Cancelled" ? "Cancelled" : "Cancel Trip"}
